@@ -1,0 +1,6 @@
+{
+  "name": "Selva Clash",
+  "description": "Amazon rainforest pixel-art trivia battle arena with scaling math, science, and history duels, 1v1 and 2v2 code matchmaking, daily challenges, and ranked leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
